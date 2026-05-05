@@ -16,3 +16,7 @@ dist/
 
 # Obsidian-specific local data (in case anyone tests the plugin from a vault)
 data.json
+
+# Local scratchpad for in-progress ideas, screenshots, drafts, unrelated
+# notes — never committed. Drop anything you want Claude to see but not push.
+_local/
