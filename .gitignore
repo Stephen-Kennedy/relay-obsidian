@@ -1,0 +1,18 @@
+# Standard Node / TypeScript
+node_modules/
+*.log
+.env
+.env.local
+
+# Build artifacts (Obsidian plugins ship main.js committed in releases, but
+# leave this off until the toolchain is set up; the sample plugin's gitignore
+# is the authoritative reference once we scaffold)
+dist/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Obsidian-specific local data (in case anyone tests the plugin from a vault)
+data.json
